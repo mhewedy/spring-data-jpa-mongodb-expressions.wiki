@@ -3,3 +3,5 @@
 2. update README.md file in two places: **Install** and **Next Release** sections.
 3. tag the git commit with the version number (as of v<versionNumber> e.g. v0.0.4)
 4. push the code
+5. make sure the build and push to maven central have succeeded.
+6. close the current milestone and open a new one.
