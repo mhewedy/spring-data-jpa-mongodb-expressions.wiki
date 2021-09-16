@@ -1,5 +1,5 @@
 
 1. update pom.xml with the version
 2. update README.md file in two places: **Install** and **Next Release** sections.
-3. tag the git commit with the version number
+3. tag the git commit with the version number (as of v<versionNumber> e.g. v0.0.4)
 4. push the code
